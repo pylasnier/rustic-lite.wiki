@@ -1,4 +1,3 @@
-# Block and Item Registration
 ## Registries
 Blocks and Items are registered using `DeferredRegistry` objects, which should be declared as constants:<br />
 ```
