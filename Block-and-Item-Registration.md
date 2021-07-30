@@ -1,5 +1,5 @@
 ## Registries
-Blocks and Items are registered using `DeferredRegistry` objects, which should be declared as constants:<br />
+Blocks and Items are registered using `DeferredRegister` objects, which should be declared as constants:<br />
 ```
 public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(ForgeRegistries.BLOCKS, MODID);
 public static final DeferredRegister<Item> ITEMS= DeferredRegister.create(ForgeRegistries.ITEM, MODID);
@@ -12,3 +12,9 @@ ITEMS.register(modEventBus);
 BLOCKS.register(modEventBus);
 ```
 ## Registering Blocks and Items
+Typically in ModBlocks and ModItems classes, blocks and items are registered and associated registry objects are declared using the `DeferredRegister#register` overload:
+```
+public static final RegistryObject<Block> MY_BLOCK = myBlockBLOCKS.register(blockName, blockSupplier)
+public static final RegistryObject<Item> MY_ITEM = ITEMS.register(itemName, itemSupplier)
+```
+The block and item suppliers take the lambda form `() -> new Block(myProperties)`. Classes that extend `Block` and `Item` can be used for blocks and items with specific characteristics.
