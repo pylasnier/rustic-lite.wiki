@@ -18,3 +18,5 @@ public static final RegistryObject<Block> MY_BLOCK = myBlockBLOCKS.register(bloc
 public static final RegistryObject<Item> MY_ITEM = ITEMS.register(itemName, itemSupplier)
 ```
 The block and item suppliers take the lambda form `() -> new Block(myProperties)`. Classes that extend `Block` and `Item` can be used for blocks and items with specific characteristics.
+
+NOTE: every block that you would like to be pick up-able as an item must also be registered as a `BlockItem` to the items registry.
