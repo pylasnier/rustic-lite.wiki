@@ -17,6 +17,6 @@ Typically in ModBlocks and ModItems classes, blocks and items are registered and
 public static final RegistryObject<Block> MY_BLOCK = myBlockBLOCKS.register(blockName, blockSupplier)
 public static final RegistryObject<Item> MY_ITEM = ITEMS.register(itemName, itemSupplier)
 ```
-The block and item suppliers take the lambda form `() -> new Block(myProperties)`. Classes that extend `Block` and `Item` can be used for blocks and items with specific characteristics.
+The block and item suppliers take the lambda form `() -> new Block(myProperties)`. Classes that extend `Block` and `Item` can be used for blocks and items with specific characteristics. The [properties](https://github.com/pylasnier/rustic-lite/wiki/Block-and-Item-Properties) of blocks and items are passed to the constructors.
 
 NOTE: every block that you would like to be pick up-able as an item must also be registered as a `BlockItem` to the items registry.
